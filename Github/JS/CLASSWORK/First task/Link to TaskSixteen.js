@@ -1,0 +1,1 @@
+/home/gamp/Desktop/Github/JS/CLASSWORK/TaskSixteen.js
